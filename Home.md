@@ -3,7 +3,8 @@
 
 ## Лабораторная 1
 
-Предложение: Разработать игру (https://github.com/DivineLoggika/Nikolai.github.io/blob/main/Laba%201/JOynIaD148Rhx2c6L0gM7Y362zY8zVBUa2pPxChi2nOYF6Cb21Osbke9dfgGPz2SuPyREPZ6QeQVRxwP6PN6IxEOHrTc8LrwyNEgeY-5hjrWxAlPHF8YrQSvPg6BQMZO3Kv4yjK-6KT33CnIi_oFRjpUCiGJrlZ2DrReiK5d_G_MsXuHtgpUwXAzjjZXG--Ds0x95pgpxNIUX7qaJfEGc8uTNj.png)
+Предложение: Разработать игру <br>
+![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-1.txt)<br>
 
 ### Лабораторная 2
 
