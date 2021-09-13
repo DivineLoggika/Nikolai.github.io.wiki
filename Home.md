@@ -4,7 +4,7 @@
 ## Лабораторная 1
 
 Предложение: Разработать игру <br>
-![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-1.txt)<br>
+![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/0a14b5ab1b3124b2dc91d95398b8cad972134fd6/Laba%201/01_A0.png)<br>
 
 ### Лабораторная 2
 
