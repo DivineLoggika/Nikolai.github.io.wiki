@@ -6,6 +6,8 @@
 ### Предложение: Разработать игру <br>
 ![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/0a14b5ab1b3124b2dc91d95398b8cad972134fd6/Laba%201/01_A0.png)<br>
 
+Сотрудники отдела по разработке игр, а именно Геймдизайнеры и Тестировщики, должны разработать новую игру в срок с помощью движка Unreal engine 4
+
 ### Диаграмма классов <br>
 ![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/0a14b5ab1b3124b2dc91d95398b8cad972134fd6/Laba%201/JOynIaD148Rhx2c6L0gM7Y362zY8zVBUa2pPxChi2nOYF6Cb21Osbke9dfgGPz2SuPyREPZ6QeQVRxwP6PN6IxEOHrTc8LrwyNEgeY-5hjrWxAlPHF8YrQSvPg6BQMZO3Kv4yjK-6KT33CnIi_oFRjpUCiGJrlZ2DrReiK5d_G_MsXuHtgpUwXAzjjZXG--Ds0x95pgpxNIUX7qaJfEGc8uTNj.png)<br>
 
