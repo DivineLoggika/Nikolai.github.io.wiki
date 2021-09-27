@@ -26,7 +26,7 @@
 ![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/e1937e7862cd26a54ad69c121046ad4171176e00/Laba%202/02_A0_Lab2.png)<br>
 
 ### DFD-диаграмма (блок:Управлять): <br>
-![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/e1937e7862cd26a54ad69c121046ad4171176e00/Laba%202/03_A0_Lab2.png)<br>
+![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/e1937e7862cd26a54ad69c121046ad4171176e00/Laba%202/03_A1_Lab2.png)<br>
 
 ### Usecase diagram <br>
 ![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/e1937e7862cd26a54ad69c121046ad4171176e00/Laba%202/Usecase_diagram_Lab2.png)<br>
