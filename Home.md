@@ -15,17 +15,17 @@
 ![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/0a14b5ab1b3124b2dc91d95398b8cad972134fd6/Laba%201/fP4nJiCm58Rd-XHM9XWgqOeHeQRCaR8WPYingTNKHY-E62XIA1CI6nm0E44eb0P4UuRd6_520YqpGwHV__ly-t_n8BC2R3v9MJPM-ao0c70HMGFyWdM68XedO78T7vcKh9EHif9rV01ptZZ3b1023SGIjgtBhRmyav78vByJKtbgkJKSL3AoF5OW8wkCPatVS8-BZ7luY6itSuMxnbTSOOKVNW.png)<br>
 
 ## Лабораторная 2
-###IDEF0 diagram
+### IDEF0 diagram
 
 Контекстная:
 
-###На диаграмме изображен процесс создания игры.
+### На диаграмме изображен процесс создания игры.
 
 Дочерняя диаграмма:
 
-###DFD-диаграмма (блок:Управлять):
+### DFD-диаграмма (блок:Управлять):
 
-###Usecase diagram
+### Usecase diagram
 
 ## Лабораторная 3
 
