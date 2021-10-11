@@ -18,7 +18,7 @@
 ### IDEF0 diagram
 
 Контекстная: <br>
-![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/e1937e7862cd26a54ad69c121046ad4171176e00/Laba%202/01_A0_Lab2.png)<br>
+![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/4f9b8342256931bc18330ec9e113cbb7e7304f1b/Laba%202/01(1)_A0.png)<br>
 
 ### На диаграмме изображен процесс создания игры.
 
