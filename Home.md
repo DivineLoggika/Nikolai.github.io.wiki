@@ -45,6 +45,15 @@
 
 ## Лабораторная 3
 
+### DFD-диаграмма (блок:Изготовить):<br>
+![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/447e32381e042bac9960f2272ceba9cd0ecf01bc/%D0%9B%D0%B0%D0%B1%203/01_A3.png)<br>
+
+### Диаграмма последовательности: <br>
+![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/447e32381e042bac9960f2272ceba9cd0ecf01bc/%D0%9B%D0%B0%D0%B1%203/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.png)<br>
+
+### ER-диаграмма: <br>
+![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/447e32381e042bac9960f2272ceba9cd0ecf01bc/%D0%9B%D0%B0%D0%B1%203/ER-%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.png)<br>
+
 ## Лабораторная 4
 
 ## Лабораторная 5
