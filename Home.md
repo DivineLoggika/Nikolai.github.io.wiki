@@ -56,7 +56,6 @@
 ![blah](https://github.com/DivineLoggika/Nikolai.github.io/blob/447e32381e042bac9960f2272ceba9cd0ecf01bc/%D0%9B%D0%B0%D0%B1%203/ER-%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.png)<br>
 Версия продукта является записью в БД, которая относится к информационным потокам, и состоит из: отчета о продукте, списка изменений, кода, времени и даты
 ## Лабораторная 4
-# Лабораторная работа 4
 ## Задачи
 ![issues](https://github.com/lulu2kan/lulu2kan.github.io/blob/main/project/Issues.png)
 ## Канбан-доска
